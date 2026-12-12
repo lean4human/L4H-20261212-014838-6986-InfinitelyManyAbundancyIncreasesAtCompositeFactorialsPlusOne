@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-014838-6986-InfinitelyManyAbundancyIncreasesAtCompositeFactorialsPlusOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many positive integers $n$ for which $n!+1$ is composite and $h(n!+1)<h((n+1)!+1)$?",
+          "title": "Abundancy increases at composite terms of the factorial-plus-one sequence",
+          "value": "The paper proves that the abundancy of the factorial-plus-one sequence tends to one. This question probes local variation in the ratio at composite starting terms."
+        },
+        "zh": {
+          "statement": "是否存在无穷多个正整数 $n$，使得 $n!+1$ 为合数且 $h(n!+1)<h((n+1)!+1)$？",
+          "title": "阶乘加一序列在合数项处的丰度上升",
+          "value": "论文证明了阶乘加一序列的丰度趋于一。这一问题考察该比值从合数项出发时的局部变化。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Joshua Zelinsky"
+        ],
+        "locator": "Section Three, page sixteen, final paragraph following Conjecture Thirty-Five. The abundancy index is defined on page two.",
+        "path": "README.md",
+        "prior_credit": "Joshua Zelinsky posed the question and tentatively conjectured an affirmative answer. He cites Wilson’s theorem for the infinitude of composite terms.",
+        "revision": "cb26a8b62372e3e8e5a1c0229e494e3872806e4f",
+        "sha256": "16c5b2fae710557ed3d323f4a17586c6e0a08a368015046862e72d6ac8503c77"
+      },
+      "state": "preparing",
+      "target_digest": "95b0405de93b53b2ebfa9df554f23e67efac098a893d548ee5d90f1ed7a75359"
+    }
+  }
 }
