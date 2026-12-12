@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The Lean function accepts natural numbers. Both evaluations in the target are at least two, so the zero-input value has no bearing on the claim.",
+      "clause": "abundancy-definition",
+      "conclusion": "At each evaluated argument the function is the exact divisor-sum ratio used to define the sequence on page sixteen.",
+      "definitions": "The finite divisor set enumerates each positive divisor once for positive input. The rational sum divided by the input implements the ratio from pages one and two.",
+      "dependencies": "The clause uses the Mathlib natural divisor finset, its finite sum of rational casts and rational division.",
+      "hypotheses": "The two positive inputs follow from the natural factorial with one added. Both rational denominators are nonzero.",
+      "nonvacuity": "The divisor set for either positive argument contains one and the argument, so each evaluation uses a genuine sum and a positive denominator.",
+      "quantifiers": "The manuscript defines the ratio for every positive integer argument. The Lean function is applied only at the two positive factorial-plus-one values.",
+      "scope_and_credit": "Zelinsky describes the usual abundancy index on page two and uses it to define the factorial-plus-one sequence on page sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bound zero excludes a witness of zero. A finite qualifying set would be bounded and would fail the condition above its bound.",
+      "clause": "infinitely-many-positive-indices",
+      "conclusion": "Above each natural bound there must be a single index meeting both of the source requirements, making the qualifying set unbounded.",
+      "definitions": "The natural number order provides the bounds. The qualifying indices satisfy both compositeness of the earlier term and a strict rise to the next term.",
+      "dependencies": "The equivalence uses the order of the natural numbers and the finiteness of each bounded subset.",
+      "hypotheses": "Every natural number is an eligible bound. A witness strictly larger than the bound is a positive integer.",
+      "nonvacuity": "The universal quantifier includes every natural bound and its body requests an actual witness at each bound.",
+      "quantifiers": "Lean gives an existential witness after each universal natural bound. This is equivalent to infinitude for a subset of the positive integers.",
+      "scope_and_credit": "The infinitude wording is in Zelinsky’s separately posed composite-term question in the final paragraph on page sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Strict lower and upper bounds exclude the trivial divisors one and the term itself. Prime terms provide no divisor satisfying the clause.",
+      "clause": "composite-earlier-term",
+      "conclusion": "The Lean conjunction requires the earlier term to be composite at each index counted by the infinitude condition.",
+      "definitions": "For a natural number at least two, being composite is equivalent to having a natural divisor strictly between one and the number.",
+      "dependencies": "The Lean clause uses natural factorial, the natural order and natural divisibility. Wilson’s theorem supplies context for the open question.",
+      "hypotheses": "Both occurrences of the integer in the divisor tests are the factorial of the witness index with one added. The successor term may have either primality status.",
+      "nonvacuity": "The paper cites Wilson’s theorem for infinitely many composite terms. A strictly larger next abundancy is a second condition at the same index.",
+      "quantifiers": "The proper divisor is existentially quantified within the same witness index chosen above the arbitrary bound.",
+      "scope_and_credit": "The last paragraph on page sixteen adds the composite requirement in a separate question following Conjecture Thirty-Five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An equal abundancy or a drop fails the inequality. The successor is the immediate next index even at a small starting index.",
+      "clause": "strict-increase-to-successor",
+      "conclusion": "The earlier abundancy is strictly smaller than the next abundancy, as in the source comparison at the index and its successor.",
+      "definitions": "Each side is the rational abundancy of a factorial-plus-one term. The right-hand factorial uses the successor of the witness index.",
+      "dependencies": "The comparison uses rational order and the local divisor-sum definition. The limit from Theorem Twenty-Nine supplies context for the question.",
+      "hypotheses": "The earlier term satisfies the composite clause. Both abundancy inputs are positive, and the successor term may have either primality status.",
+      "nonvacuity": "Page sixteen gives an adjacent rise from index three to four with prime earlier term. The open question concerns rises at arbitrarily large indices where the earlier term is composite.",
+      "quantifiers": "The comparison concerns the same witness index as the divisor clause, with a witness required above each natural bound.",
+      "scope_and_credit": "The formal question on page sixteen gives the strict ordering explicitly, and Zelinsky then tentatively conjectures an affirmative answer.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f1bf1ab92d381a0bcdde0770f231329a6a0568d1f4d000db3f8395a4acbbfe97",
+  "repository": "lean4human/L4H-20261212-014838-6986-InfinitelyManyAbundancyIncreasesAtCompositeFactorialsPlusOne",
+  "reviewer_operation": "site-review-uG2m8OZlbI3GAfPXRRRvY0eRouUzg78Gqvztjv6aQRM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The exact question after Conjecture Thirty-Five on page sixteen specifies infinitely many indices, compositeness of the earlier factorial-plus-one term, and a strict rise to the next term. Pages one and two define the positive divisor sum and its ratio to the argument. Page sixteen identifies the ratio at the factorial plus one as the sequence under comparison. The four anchored clauses cover the definition and every condition at the same index.",
+  "source_digest": "16c5b2fae710557ed3d323f4a17586c6e0a08a368015046862e72d6ac8503c77",
+  "target_id": "proposition"
+}

@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For a positive integer $m$, let $\\sigma(m)$ be the sum of its positive divisors and let $h(m)=\\frac{\\sigma(m)}{m}$ be its abundancy index.",
+      "id": "abundancy-definition",
+      "lean_fragment": "let abundancy (m : ℕ) : ℚ :=\n    Finset.sum (Nat.divisors m) (fun d => (d : ℚ)) / (m : ℚ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Are there infinitely many positive integers $n$",
+      "id": "infinitely-many-positive-indices",
+      "lean_fragment": "∀ N : ℕ, ∃ n : ℕ,\n    N < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for which $n!+1$ is composite and",
+      "id": "composite-earlier-term",
+      "lean_fragment": "(∃ d : ℕ, 1 < d ∧ d < Nat.factorial n + 1 ∧ d ∣ Nat.factorial n + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is composite and $h(n!+1)<h((n+1)!+1)$?",
+      "id": "strict-increase-to-successor",
+      "lean_fragment": "abundancy (Nat.factorial n + 1) < abundancy (Nat.factorial (n + 1) + 1)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-cb26a8b62372e3e8e5a1c0229e494e3872806e4f",
+  "reading": {
+    "en": {
+      "contribution": "The Lean proposition expresses infinitude using an arbitrary natural number bound. It requires a proper divisor greater than one of the earlier term and compares the two consecutive abundancy indices in the rational numbers.",
+      "credit": "Joshua Zelinsky posed this question and tentatively suggested a positive answer in his 2023 article in Integers. His reference to Wilson’s theorem explains the infinitude of composite terms. The question concerns the indices at which compositeness and strict increase occur together.",
+      "motivation": "The abundancy of a factorial plus one tends to one. The paper observes a rise at a small index and asks whether strict rises occur infinitely often when the earlier term is composite.",
+      "statement": "Are there infinitely many positive integers $n$ for which $n!+1$ is composite and $h(n!+1)<h((n+1)!+1)$?",
+      "title": "Abundancy increases at composite terms of the factorial-plus-one sequence"
+    },
+    "zh": {
+      "contribution": "Lean 用任意自然数上界表达指标的无穷性，要求前一项存在大于一的真因数，并在有理数中严格比较相邻两项的丰度指数。",
+      "credit": "Joshua Zelinsky 在二〇二三年发表于《Integers》的论文中提出此问，并暂且猜测答案为是。他用威尔逊定理说明合数项有无穷多项。此问考察合数前项与严格上升同时出现的指标。",
+      "motivation": "阶乘加一所得整数的丰度指数趋于一。论文举出一个小指标处的上升例子，并追问以前一项为合数时，严格上升是否仍会发生无穷多次。",
+      "statement": "是否存在无穷多个正整数 $n$，使得 $n!+1$ 为合数且 $h(n!+1)<h((n+1)!+1)$？",
+      "title": "阶乘加一序列在合数项处的丰度上升"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-014838-6986-InfinitelyManyAbundancyIncreasesAtCompositeFactorialsPlusOne",
+  "review_scope": {
+    "boundary_cases": "A bound of zero already requires a positive witness. Both arguments are at least two, and the strict divisor bounds exclude one and the entire earlier term.",
+    "correspondence": {
+      "conclusion": "Above every bound there is a witness for which the abundancy at the next index strictly exceeds the abundancy at the witness index.",
+      "correspondence": "An infinite set of positive integers is unbounded in the natural numbers, and every unbounded subset is infinite. The same witness supplies both the composite term and the earlier term of the comparison.",
+      "definitions": "Pages one and two define the positive divisor sum and its ratio to the positive argument. Page sixteen defines the sequence by evaluating that ratio at the factorial plus one.",
+      "hypotheses": "The witness index is positive, and the factorial plus one at that index is composite. A divisor strictly between one and the number expresses compositeness.",
+      "reviewer": "site-review-uG2m8OZlbI3GAfPXRRRvY0eRouUzg78Gqvztjv6aQRM",
+      "scope": "The author separately poses the question with the composite requirement in the final paragraph of page sixteen. The nearby Conjecture Thirty-Two asks for strict increases without a compositeness requirement.",
+      "source_statement": "The final paragraph of page sixteen asks whether infinitely many indices have a composite factorial-plus-one term followed by a term of strictly greater abundancy."
+    },
+    "dependencies": "The target imports Mathlib for natural factorial, divisibility, the divisor finset, finite sums and rational arithmetic. The literature supplies the source definitions and contextual results.",
+    "domains": "Indices and divisors are natural numbers. Both factorial-plus-one arguments are positive, and rational division represents their exact abundancy values.",
+    "nonvacuity": "The target requires an actual witness above every bound. The paper uses Wilson’s theorem to explain why the composite requirement has infinitely many candidate indices, leaving the simultaneous strict increase as the open condition.",
+    "preparer": "site-publication-cb26a8b62372e3e8e5a1c0229e494e3872806e4f",
+    "reviewer": "site-review-uG2m8OZlbI3GAfPXRRRvY0eRouUzg78Gqvztjv6aQRM",
+    "source_sha256": "16c5b2fae710557ed3d323f4a17586c6e0a08a368015046862e72d6ac8503c77",
+    "target_digest": "95b0405de93b53b2ebfa9df554f23e67efac098a893d548ee5d90f1ed7a75359"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Joshua Zelinsky"
+    ],
+    "locator": "Section Three, page sixteen, final paragraph following Conjecture Thirty-Five. The abundancy index is defined on page two.",
+    "path": "README.md",
+    "prior_credit": "Joshua Zelinsky posed the question and tentatively conjectured an affirmative answer. He cites Wilson’s theorem for the infinitude of composite terms.",
+    "revision": "cb26a8b62372e3e8e5a1c0229e494e3872806e4f",
+    "sha256": "16c5b2fae710557ed3d323f4a17586c6e0a08a368015046862e72d6ac8503c77"
+  },
+  "source_digest": "16c5b2fae710557ed3d323f4a17586c6e0a08a368015046862e72d6ac8503c77",
+  "sources": {
+    "README.md": {
+      "sha256": "16c5b2fae710557ed3d323f4a17586c6e0a08a368015046862e72d6ac8503c77"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  let abundancy (m : ℕ) : ℚ :=\n    Finset.sum (Nat.divisors m) (fun d => (d : ℚ)) / (m : ℚ)\n  ∀ N : ℕ, ∃ n : ℕ,\n    N < n ∧\n    (∃ d : ℕ, 1 < d ∧ d < Nat.factorial n + 1 ∧ d ∣ Nat.factorial n + 1) ∧\n    abundancy (Nat.factorial n + 1) < abundancy (Nat.factorial (n + 1) + 1)\n",
+    "state": "preparing",
+    "target_digest": "95b0405de93b53b2ebfa9df554f23e67efac098a893d548ee5d90f1ed7a75359"
+  },
+  "target_id": "proposition"
+}
