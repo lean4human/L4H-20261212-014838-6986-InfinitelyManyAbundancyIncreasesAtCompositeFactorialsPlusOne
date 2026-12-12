@@ -24,6 +24,30 @@
           "value": "论文证明了阶乘加一序列的丰度趋于一。这一问题考察该比值从合数项出发时的局部变化。"
         }
       },
+      "review": {
+        "boundary_cases": "A bound of zero already requires a positive witness. Both arguments are at least two, and the strict divisor bounds exclude one and the entire earlier term.",
+        "correspondence": {
+          "conclusion": "Above every bound there is a witness for which the abundancy at the next index strictly exceeds the abundancy at the witness index.",
+          "correspondence": "An infinite set of positive integers is unbounded in the natural numbers, and every unbounded subset is infinite. The same witness supplies both the composite term and the earlier term of the comparison.",
+          "definitions": "Pages one and two define the positive divisor sum and its ratio to the positive argument. Page sixteen defines the sequence by evaluating that ratio at the factorial plus one.",
+          "hypotheses": "The witness index is positive, and the factorial plus one at that index is composite. A divisor strictly between one and the number expresses compositeness.",
+          "reviewer": "site-review-uG2m8OZlbI3GAfPXRRRvY0eRouUzg78Gqvztjv6aQRM",
+          "scope": "The author separately poses the question with the composite requirement in the final paragraph of page sixteen. The nearby Conjecture Thirty-Two asks for strict increases without a compositeness requirement.",
+          "source_statement": "The final paragraph of page sixteen asks whether infinitely many indices have a composite factorial-plus-one term followed by a term of strictly greater abundancy."
+        },
+        "dependencies": "The target imports Mathlib for natural factorial, divisibility, the divisor finset, finite sums and rational arithmetic. The literature supplies the source definitions and contextual results.",
+        "domains": "Indices and divisors are natural numbers. Both factorial-plus-one arguments are positive, and rational division represents their exact abundancy values.",
+        "evidence": {
+          "audit_sha256": "b847c4e2d62afcbacdecc7b165e56cf58f83a1a594ecd18aee338859505d53cc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f1bf1ab92d381a0bcdde0770f231329a6a0568d1f4d000db3f8395a4acbbfe97"
+        },
+        "nonvacuity": "The target requires an actual witness above every bound. The paper uses Wilson’s theorem to explain why the composite requirement has infinitely many candidate indices, leaving the simultaneous strict increase as the open condition.",
+        "preparer": "site-publication-cb26a8b62372e3e8e5a1c0229e494e3872806e4f",
+        "reviewer": "site-review-uG2m8OZlbI3GAfPXRRRvY0eRouUzg78Gqvztjv6aQRM",
+        "source_sha256": "16c5b2fae710557ed3d323f4a17586c6e0a08a368015046862e72d6ac8503c77",
+        "target_digest": "95b0405de93b53b2ebfa9df554f23e67efac098a893d548ee5d90f1ed7a75359"
+      },
       "source": {
         "authors": [
           "Joshua Zelinsky"
@@ -34,7 +58,7 @@
         "revision": "cb26a8b62372e3e8e5a1c0229e494e3872806e4f",
         "sha256": "16c5b2fae710557ed3d323f4a17586c6e0a08a368015046862e72d6ac8503c77"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "95b0405de93b53b2ebfa9df554f23e67efac098a893d548ee5d90f1ed7a75359"
     }
   }
